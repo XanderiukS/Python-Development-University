@@ -30,7 +30,7 @@
 
 SIGMA Vision is a web application where the user uploads an image and watches how it changes when it passes through different filters. It explains each step with the language of signals and systems: the grayscale image is the input signal `x(m, n)`, the kernel is the impulse response `h(m, n)` of an LTI system, and the filtered image is the output `y(m, n) = x(m, n) * h(m, n)`.
 
-This project was developed for the **Systems Analysis** course of my **Systems Engineering** degree as a team project.
+This project was developed for the **Systems Analysis** course of my **Systems Engineering** degree as a team project. The original repository is [DQUANC/proyecto-senales](https://github.com/DQUANC/proyecto-senales); this copy is kept here as part of my coursework portfolio.
 
 The learning goal is to connect convolution in the spatial domain with multiplication in the frequency domain, showing both views of the same filter side by side.
 
